@@ -158,3 +158,33 @@ v.append(legend(40, 640, [("intake", "entrada + score do sinistro"), ("review", 
 out = os.path.join(os.path.dirname(os.path.abspath(__file__)), "v1.svg")
 open(out, "w", encoding="utf-8").write(svg(1820, 670, "ClaimSense · v1", "Uma API Spring Boot: sinistros recebem score de um modelo explicável; documentos são anonimizados, extraídos pelo Claude e conferidos.", "".join(v)))
 print("ok")
+
+# ---------- v1 (English, for README.en.md) ----------
+# Same layout as v1; only the words change.
+v = []
+v.append('<rect x="376" y="100" width="1400" height="500" rx="10" class="g"/>' + glyph("box", 390, 107, 16, "#8C6A43") + '<text x="414" y="120" class="gl">DOCKER COMPOSE</text>')
+v.append('<rect x="24" y="128" width="252" height="304" rx="10" class="g"/><text x="38" y="148" class="gl">OUTSIDE</text>')
+v.append(box(A, R1, "Providers", "EDI · API clients", "slate", icons=("globe",)))
+v.append(box(A, R2, "Claims examiner", "queue · decisions", "slate", icons=("user",)) + devices(A + 110, R2 + 84, ("laptop",), "browser"))
+v.append(box(W, R2, "Web UI", "React · nginx", "indigo", icons=("monitor",), kind="part"))
+v.append('<rect x="740" y="140" width="620" height="440" rx="8" fill="#5B5BD6" fill-opacity="0.06" stroke="#5B5BD6" stroke-width="1.5" stroke-dasharray="6 4"/>'
+         '<text x="754" y="568" class="gl" style="fill:#5B5BD6">SPRING BOOT API</text>')
+v.append(box(X1, R1, "Claims API", "intake · routing · audit", "indigo", icons=("terminal",), kind="part"))
+v.append(box(X2, R1, "Risk model", "score · explanation", "teal", icons=("gauge",), kind="part"))
+v.append(box(X1, R2, "Documents", "redact · extract · verify", "indigo", icons=("file",), kind="part"))
+v.append(box(X2, R3, "Evaluator", "golden set · accuracy", "purple", icons=("check",), kind="part"))
+v.append(box(X3, R1, "PostgreSQL", "claims · factors · events", "red", icons=("database",)))
+v.append(box(X3, R2, "Claude API", "structured output", "teal", icons=("claude",), kind="api"))
+v.append(arrow([(260, R1 + 32), (760, R1 + 32)], "submit claim", flow="intake"))
+v.append(arrow([(980, R1 + 32), (1120, R1 + 32)], "score", flow="intake", dy=-22))
+v.append(arrow([(870, R1), (870, 124), (1630, 124), (1630, R1)], "claim · risk factors · audit events", at=0.5, flow="intake"))
+v.append(arrow([(260, R2 + 32), (400, R2 + 32)], flow="review"))
+v.append(arrow([(620, R2 + 16), (690, R2 + 16), (690, R1 + 48), (760, R1 + 48)], "queue · decide", at=0.5, flow="review", dy=0))
+v.append(arrow([(620, R2 + 44), (760, R2 + 44)], flow="doc"))
+v.append(arrow([(980, R2 + 32), (1520, R2 + 32)], "redacted text → typed JSON", flow="doc"))
+v.append(arrow([(510, R2 + 64), (510, R3 + 32), (1120, R3 + 32)], "run eval", at=0.6, flow="evals"))
+v.append(arrow([(1230, R3), (1230, R2 + 52), (980, R2 + 52)], "6 labelled docs", at=0.5, flow="evals", dy=16))
+v.append(legend(40, 640, [("intake", "claim intake + scoring"), ("review", "examiner review"), ("doc", "document intake"), ("evals", "evals")]))
+out = os.path.join(os.path.dirname(os.path.abspath(__file__)), "v1.en.svg")
+open(out, "w", encoding="utf-8").write(svg(1820, 670, "ClaimSense · v1", "One Spring Boot API: claims are scored by an explainable model; documents are redacted, extracted by Claude and verified.", "".join(v)))
+print("ok en")

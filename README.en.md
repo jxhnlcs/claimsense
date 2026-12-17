@@ -1,6 +1,6 @@
 # ClaimSense: AI-assisted health insurance claims triage
 
-> 🇧🇷 Versão principal em português: [README.md](README.md). Diagrams and UI are currently in Portuguese.
+> 🇧🇷 Versão principal em português: [README.md](README.md). The web UI and the flow diagrams are currently in Portuguese.
 
 ClaimSense takes in health insurance claims, scores each one for risk with an explainable ML model,
 routes it to auto-approval, an examiner or the Special Investigations Unit (SIU), and turns
@@ -12,7 +12,7 @@ Claude API (structured outputs) · JUnit 5 · Testcontainers · Vitest · Docker
 
 > All data is synthetic. No real PHI anywhere in this repository.
 
-<img src="docs/architecture/v1.png" width="720" alt="Architecture">
+<img src="docs/architecture/v1.en.png" width="720" alt="ClaimSense architecture: providers and the claims examiner reach a Spring Boot API with a claims API, risk model, document extraction and evaluator; it stores data in PostgreSQL and calls the Claude API for documents">
 
 More in [ARCHITECTURE.md](ARCHITECTURE.md) (Portuguese). Leia em português: [README.md](README.md).
 
