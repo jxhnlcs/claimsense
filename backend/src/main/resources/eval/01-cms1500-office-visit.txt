@@ -1,0 +1,18 @@
+HEALTH INSURANCE CLAIM FORM (CMS-1500) - TEXT EXPORT
+Payer: Northwind Health Plan
+
+Patient Name: Maria Delgado
+DOB: 04/12/1981
+Patient Address: 1820 Lakeview Dr, Tampa, FL 33602
+Member ID: NWH448210937
+SSN: 512-44-8890
+
+Billing Provider: Bayside Family Medicine
+NPI: 1457382910
+Phone: (813) 555-0142
+Network: In-Network
+
+Date of Service: 03/14/2026
+CPT: 99214
+ICD-10: E11.9
+Total Charges: $185.00

@@ -1,0 +1,44 @@
+# Full stack: PostgreSQL + Spring Boot API + React UI (served by nginx).
+#   docker compose up --build        → UI on http://localhost:3000, API on http://localhost:8080
+# Optional: put ANTHROPIC_API_KEY in a .env file next to this one to use Claude for document extraction.
+services:
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_DB: claimsense
+      POSTGRES_USER: claimsense
+      POSTGRES_PASSWORD: claimsense
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U claimsense -d claimsense"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+
+  api:
+    build: ./backend
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DB_URL: jdbc:postgresql://db:5432/claimsense
+      DB_USER: claimsense
+      DB_PASSWORD: claimsense
+      CORS_ORIGINS: http://localhost:3000,http://localhost:5173
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      EXTRACTION_PROVIDER: ${EXTRACTION_PROVIDER:-auto}
+    ports:
+      - "8080:8080"
+
+  web:
+    build: ./frontend
+    depends_on:
+      - api
+    ports:
+      - "3000:80"
+
+volumes:
+  pgdata:

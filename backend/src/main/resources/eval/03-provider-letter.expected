@@ -1,0 +1,10 @@
+_title=Provider letter (free text, no labels)
+memberId=NWH120983455
+providerName=Harbor Orthopedic Associates
+providerNpi=1678293045
+serviceDate=2026-01-22
+procedureCode=29881
+diagnosisCode=S83.241A
+billedAmount=4820.00
+networkStatus=in-network
+priorAuthNumber=AUTH-55821-K

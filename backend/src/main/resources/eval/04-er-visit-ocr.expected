@@ -1,0 +1,10 @@
+_title=ER visit, noisy OCR scan
+memberId=NWH33O918274
+providerName=Mercy General Hospital Emergency Dept
+providerNpi=1928374650
+serviceDate=2026-11-02
+procedureCode=99285
+diagnosisCode=R07.9
+billedAmount=1640.00
+networkStatus=in-network
+priorAuthNumber=

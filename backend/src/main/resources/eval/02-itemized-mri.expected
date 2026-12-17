@@ -1,0 +1,10 @@
+_title=Itemized statement, knee MRI (table layout)
+memberId=NWH771034562
+providerName=St. Augustine Imaging Center
+providerNpi=1093847561
+serviceDate=2026-02-03
+procedureCode=73721
+diagnosisCode=M17.11
+billedAmount=2950.00
+networkStatus=out-of-network
+priorAuthNumber=PA-2026-118374

@@ -1,0 +1,10 @@
+_title=Lab invoice without a CPT code (must stay empty)
+memberId=NWH556677120
+providerName=ClearPath Laboratories
+providerNpi=1205938476
+serviceDate=2026-08-27
+procedureCode=
+diagnosisCode=Z00.00
+billedAmount=48.00
+networkStatus=
+priorAuthNumber=

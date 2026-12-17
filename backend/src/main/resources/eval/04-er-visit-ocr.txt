@@ -1,0 +1,10 @@
+MERCY GENERAL HOSPITAL — EMERGENCY DEPT   (scanned, OCR)
+
+Patlent Name : Daniel Kim
+Member ld: NWH33O918274
+Provider: Mercy General Hospital Emergency Dept
+NPl: 1928374650
+Service Date: 11/02/2026
+Procedure Code 99285     Diagnosis Code R07.9
+Amount Billed: $1,640.00
+In-network facility.

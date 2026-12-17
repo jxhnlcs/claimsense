@@ -1,0 +1,6 @@
+.env
+study/
+node_modules/
+target/
+dist/
+*.svg.tmp

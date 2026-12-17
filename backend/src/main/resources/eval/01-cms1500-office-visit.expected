@@ -1,0 +1,10 @@
+_title=CMS-1500, office visit (clean form)
+memberId=NWH448210937
+providerName=Bayside Family Medicine
+providerNpi=1457382910
+serviceDate=2026-03-14
+procedureCode=99214
+diagnosisCode=E11.9
+billedAmount=185.00
+networkStatus=in-network
+priorAuthNumber=

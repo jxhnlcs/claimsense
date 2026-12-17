@@ -1,0 +1,10 @@
+CLEARPATH LABORATORIES — PATIENT INVOICE
+
+Patient Name: Thomas Wright
+Member ID: NWH556677120
+Provider: ClearPath Laboratories
+NPI: 1205938476
+Date of Service: 08/27/2026
+Test performed: complete blood count with automated differential
+Diagnosis Code: Z00.00
+Total Charges: $48.00

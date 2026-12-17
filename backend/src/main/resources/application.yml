@@ -1,0 +1,28 @@
+spring:
+  application:
+    name: claimsense-api
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/claimsense}
+    username: ${DB_USER:claimsense}
+    password: ${DB_PASSWORD:claimsense}
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+
+claimsense:
+  extraction:
+    # auto = Claude quando ANTHROPIC_API_KEY está definida; senão, o extrator regex determinístico
+    provider: ${EXTRACTION_PROVIDER:auto}
+    model: ${CLAUDE_MODEL:claude-opus-5-5}
+  seed:
+    enabled: ${SEED_DEMO_DATA:true}
+    claims: 40
+  cors:
+    allowed-origins: ${CORS_ORIGINS:http://localhost:5173}
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info

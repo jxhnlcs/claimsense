@@ -1,0 +1,15 @@
+ST. AUGUSTINE IMAGING CENTER - ITEMIZED STATEMENT
+
+Patient: Kevin O'Brien          Date of birth: 1975-09-30
+Member ID: NWH771034562
+Rendering Provider: St. Augustine Imaging Center
+NPI: 1093847561
+Prior Authorization #: PA-2026-118374
+Provider is out-of-network for this plan.
+
+DOS        CODE    DESCRIPTION                        CHARGE
+02/03/2026 73721   MRI lower extremity joint w/o dye  $2,950.00
+           Dx: M17.11 Unilateral primary osteoarthritis, right knee
+
+Total Billed: $2,950.00
+Questions? billing@staugustineimaging.example
